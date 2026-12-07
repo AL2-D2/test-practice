@@ -1,0 +1,25 @@
+{
+  "name": "test-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "capitalize.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AL2-D2/test-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AL2-D2/test-practice/issues"
+  },
+  "homepage": "https://github.com/AL2-D2/test-practice#readme",
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.17",
+    "jest": "^30.5.2"
+  }
+}
