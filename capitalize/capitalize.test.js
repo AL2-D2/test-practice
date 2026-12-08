@@ -1,9 +1,9 @@
 import { capitalizer } from "./capitalize.js";
 
 test("capitalize the first letter of the input", () => {
-    var input = "bar";
-    var actual = capitalizer(input);
-    var expected = "Bar";
+    const input = "bar";
+    const actual = capitalizer(input);
+    const expected = "Bar";
 
     expect(actual).toBe(expected);
 });
@@ -13,8 +13,8 @@ test("handles an empty string", () => {
 });
 
 test("handles non-string elements", () => {
-    var input = 5;
-    var actual = capitalizer(input);
-    var expected = input;
+    const input = 5;
+    const actual = capitalizer(input);
+    const expected = input;
     expect(actual).toBe(expected);
 });

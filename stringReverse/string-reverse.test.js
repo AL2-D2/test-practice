@@ -1,17 +1,17 @@
 import { reverse } from "./string-reverse.js";
 
 test(("reverses the given text"), () => {
-    var input = "bar";
-    var actual = reverse(input);
-    var expected = "rab";
+    const input = "bar";
+    const actual = reverse(input);
+    const expected = "rab";
 
     expect(actual).toBe(expected);
 });
 
 test(("reverses the given text"), () => {
-    var input = "delicate";
-    var actual = reverse(input);
-    var expected = "etaciled";
+    const input = "delicate";
+    const actual = reverse(input);
+    const expected = "etaciled";
 
     expect(actual).toBe(expected);
 });
