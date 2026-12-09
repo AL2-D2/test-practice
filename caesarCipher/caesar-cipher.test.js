@@ -32,3 +32,15 @@ test("preserves punctuation, spaces and etc.", () => {
 
     expect(actual).toBe(expected);
 });
+
+test("wrapping from 'z' to 'a'", () => {
+
+    const input = {
+        text: "gdd, FDsaf!",
+        key: 1421
+    };
+    const expected = "xuu, WUjrw!";
+    const actual = caesarCipher(input.text, input.key);
+
+    expect(actual).toBe(expected);
+});
