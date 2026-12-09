@@ -3,20 +3,16 @@ export function caesarCipher(text, key) {
     const textArray = text.split("");
     let cipherText = "";
 
-    for (let letter of textArray) {
-        if (letter == letter.toUpperCase()) {
-            letter = letter.toLowerCase();
-            const alphabetPlaceNumber = alphabet.indexOf(letter);
-            const cipherEqualLetter = alphabet.at(alphabetPlaceNumber + key).toUpperCase();
+    for (const letter of textArray) {
+        let alphabetPlaceNumber = alphabet.indexOf(letter);
+        let cipherEqualLetter = alphabet.at(alphabetPlaceNumber + key);
 
-            cipherText += cipherEqualLetter;
+        if (letter == letter.toUpperCase()) {
+            alphabetPlaceNumber = alphabet.indexOf(letter.toLowerCase());
+            cipherEqualLetter = alphabet.at(alphabetPlaceNumber + key).toUpperCase();
         }
-        else {
-            const alphabetPlaceNumber = alphabet.indexOf(letter);
-            const cipherEqualLetter = alphabet.at(alphabetPlaceNumber + key);
-            cipherText += cipherEqualLetter;
-        }
+        cipherText += cipherEqualLetter;
+
     }
     return cipherText;
 }
-
