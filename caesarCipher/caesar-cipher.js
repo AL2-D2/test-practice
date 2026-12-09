@@ -10,9 +10,10 @@ export function caesarCipher(text, key) {
         if (alphabetPlaceNumber === -1) {
             cipherLetter = letter; // if the letter is not an alphabetic character like: (!, %, ?), it is assigned to the cipherLetter immediately.
         }
-        let iterationNumber = 0;
 
+        let iterationNumber = 0;
         while (cipherLetter === undefined) {
+
             while (key > alphabet.length) { // reducing the key number until it is lower than alphabet.length to make it exceed and go over all of the alphabet ONLY one time.
                 key -= alphabet.length;
             }
@@ -23,6 +24,7 @@ export function caesarCipher(text, key) {
                 }
                 iterationNumber++;
             }
+
             key -= iterationNumber;
             cipherLetter = alphabet.at(alphabetPlaceNumber + key);
         }
