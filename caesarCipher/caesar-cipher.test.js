@@ -30,5 +30,5 @@ test("preserves punctuation, spaces and etc.", () => {
     const expected = "Mjqqt, Ktwqi!";
     const actual = caesarCipher(input.text, input.key);
 
-    expect(actual).toBe(expected); 
+    expect(actual).toBe(expected);
 });

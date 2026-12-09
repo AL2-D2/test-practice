@@ -5,20 +5,18 @@ export function caesarCipher(text, key) {
 
     for (const letter of textArray) {
         let alphabetPlaceNumber = alphabet.indexOf(letter.toLowerCase());
-        let cipherEqualLetter = alphabet.at(alphabetPlaceNumber + key);
+        let cipherLetter = alphabet.at(alphabetPlaceNumber + key);
 
         if (alphabetPlaceNumber === -1) {
-            cipherEqualLetter = letter;
-            cipherText += cipherEqualLetter;
-            continue;
+            cipherLetter = letter; // if the letter is not an alphabetic character like: (!, %, ?), it is assigned to the cipherLetter immediately.
         }
 
-        if (letter === letter.toUpperCase()) {
+        if (letter === letter.toUpperCase() && alphabet.includes(letter.toLowerCase())) {
             alphabetPlaceNumber = alphabet.indexOf(letter.toLowerCase());
-            cipherEqualLetter = alphabet.at(alphabetPlaceNumber + key).toUpperCase();
+            cipherLetter = alphabet.at(alphabetPlaceNumber + key).toUpperCase();
         }
 
-        cipherText += cipherEqualLetter;
+        cipherText += cipherLetter;
     }
     return cipherText;
 }
