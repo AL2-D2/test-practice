@@ -21,3 +21,14 @@ test("uppercase preservation", () => {
 
     expect(actual).toBe(expected);
 });
+
+test("preserves punctuation, spaces and etc.", () => {
+    const input = {
+        text: "Hello, Forld!",
+        key: 5
+    };
+    const expected = "Mjqqt, Ktwqi!";
+    const actual = caesarCipher(input.text, input.key);
+
+    expect(actual).toBe(expected); 
+});
